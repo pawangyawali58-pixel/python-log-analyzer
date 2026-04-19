@@ -1,0 +1,5 @@
+INFO Server started
+ERROR Database failed
+INFO Running
+ERROR Timeout
+WARNING Disk low
